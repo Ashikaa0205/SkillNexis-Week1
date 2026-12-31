@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Ashikaa B R</h1>
+    <p>Full Stack Developer | Student</p>
+    <button id="themeBtn">Change Theme</button>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am a student interested in web development.</p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <p>Bachelor of Engineering – Electronics and Communication Engineering</p>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A responsive personal portfolio website using HTML, CSS and JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Contact Form</h3>
+            <p>A contact form with JavaScript validation.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Dark Mode Website</h3>
+            <p>A website with dark and light theme switching functionality.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your Name">
+
+        <br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your Email">
+
+        <br>
+
+        <label for="message">Message:</label>
+        <br>
+        <textarea id="message" placeholder="Enter your Message"></textarea>
+
+        <br>
+
+        <button type="submit">Send Message</button>
+
+        <p id="formMessage"></p>
+
+    </form>
+</section>
+<footer>
+    <p>© 2026 Ashikaa. All Rights Reserved.</p>
+
+    <div class="social-links">
+        <a href="https://github.com/Ashikaa0205" target="_blank">GitHub</a>
+
+        <a href="https://www.linkedin.com/in/ashikaabr02/" target="_blank">LinkedIn</a>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
